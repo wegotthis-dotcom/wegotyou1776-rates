@@ -12,8 +12,8 @@
     },
     "overseasMonthlyHousingAllowance": {
       "AY2025-26": 2338.0,
-      "AY2026-27": 2522.0,
-      "note": "Flat national MHA for direct foreign enrollment. Rolls over Aug 1. Source: VA.gov Post-9/11 GI Bill rates. Foreign schools use this flat rate, NOT zip-based BAH."
+      "AY2026-27": 2396.0,
+      "note": "Flat national MHA for direct foreign enrollment. Rolls over Aug 1. Source: VA.gov Post-9/11 GI Bill rates. Foreign schools use this flat rate, NOT zip-based BAH. AY2026-27 is 2396 from 2026-10-18: VA's Post-9/11 rates page lowered it from 2522 on 2026-10-13."
     }
   },
   "schools": [
